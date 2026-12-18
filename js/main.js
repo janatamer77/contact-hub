@@ -463,7 +463,7 @@ function setDataToInputs(index) {
     document.getElementById("avatarPreview").innerHTML =
       `<img src="${contactList[index].avatar}" alt="Preview" />`;
   } else {
-    document.getElementById("avatarPreview").innerHTML = displayAvatar(
+    document.getElementById("avatarPreview").innerHTML = getAvatar(
       contactList[index].name,
     );
   }
